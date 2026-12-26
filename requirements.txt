@@ -1,0 +1,32 @@
+# Web app
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+jinja2==3.1.6
+pydantic-settings>=2.8,<3
+python-dotenv>=1.0.1,<2
+httpx>=0.28.1,<1
+
+# Database and file storage (boto3 works with S3-compatible storage)
+psycopg[binary,pool]>=3.2.6,<4
+boto3>=1.37,<2
+
+# Document parsing
+pypdf==5.4.0
+python-docx==1.1.2
+
+# RAG
+langgraph>=0.2,<2
+pinecone>=5,<9
+
+# Free model providers (Ollama is called over HTTP with httpx)
+google-genai>=1,<3
+groq>=0.20,<2
+
+# Monitoring
+langfuse>=3,<5
+
+# Test data and testing
+reportlab>=4,<5
+pytest>=8,<10
+ruff>=0.17,<1
+deepeval>=4.3,<5
